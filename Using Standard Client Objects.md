@@ -1,6 +1,4 @@
-# Using Standard Client Objects
-
-
+[TOC]
 
 ## General Info
 
