@@ -14,6 +14,8 @@ They also have regular properties, each relating to a column in the table.
 
 Finally, they have methods for operations on the row, like `save`, `load`, `delete` & `revert`.
 
+Under the hood, requests are batched where possible, by default it waits 1 frame to for calls to be batched. If you want it to wait longer, change the value in the `Server` class.
+
 ## Loading all objects from the backend.
 
 ```haxe
@@ -30,6 +32,8 @@ User.all().then(
 	}
 )
 ```
+
+**Note:** I believe the Parse Server uses an maximum limit of 1000 entities, so if your table is at risk of going over this limit, use the query API instead with pagination.
 
 ## Querying the backend for objects
 
